@@ -1,2 +1,2 @@
-# -nique-fashion.
+# -Únique-fashion.
 “Discover trendy and comfortable T-shirts for every style. Shop high-quality designs, affordable prices, and fast delivery all in one place. Customize your look with our latest fashion collection.”...
